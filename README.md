@@ -1,5 +1,11 @@
 # Beyond the Ordinary
 
+[**Explore the live portfolio →**](https://purnendu2318.github.io/Beyond-The-Ordinary/) · [Download v5.0.0](https://github.com/purnendu2318/Beyond-The-Ordinary/releases/tag/v5.0.0)
+
+![Six live themes in order — Obsidian, Ivory, Titanium, Blueprint, Tokyo and Aurora](docs/themes.gif)
+
+Use the theme button in the top-right corner to switch worlds. [View a still preview](docs/social-preview.jpg).
+
 **Purnendu Roy · V5 Legacy Edition**
 
 Explore six visual worlds in one developer portfolio. Switch from code to basketball, open a letter to my future self, or print a copy of *The Roy Chronicle*. The whole experience runs in HTML, CSS and vanilla JavaScript with no build step.
